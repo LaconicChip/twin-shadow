@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 320" font-family="'Songti SC','STSong','SimSun',serif">
+  <rect x="0" y="240" width="900" height="80" fill="#A8B8B2" opacity="0.35"/>
+  <path d="M0 240 Q60 232 120 240 T240 240 T360 240 T480 240 T600 240 T720 240 T840 240 T960 240" fill="none" stroke="#6E6A61" stroke-width="2"/>
+  <rect x="60" y="200" width="240" height="40" fill="#1A1918" opacity="0.8" rx="4"/>
+  <rect x="620" y="200" width="240" height="40" fill="#1A1918" opacity="0.8" rx="4"/>
+  <path d="M300 204 L620 176" stroke="#6E6A61" stroke-width="16" stroke-linecap="round"/>
+  <circle cx="330" cy="150" r="34" fill="#1A1918"/>
+  <text x="330" y="100" font-size="24" text-anchor="middle" fill="#1A1918">重</text>
+  <circle cx="590" cy="120" r="18" fill="#6E6A61"/>
+  <text x="590" y="88" font-size="24" text-anchor="middle" fill="#6E6A61">轻</text>
+  <rect x="150" y="176" width="90" height="24" fill="#B8352B" rx="4"/>
+  <text x="195" y="160" font-size="22" text-anchor="middle" fill="#B8352B">有人压着，桥才抬起来</text>
+  <rect x="820" y="40" width="50" height="50" fill="#B8352B" rx="4"/>
+</svg>

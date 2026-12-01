@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 320" font-family="'Songti SC','STSong','SimSun',serif">
+  <rect x="0" y="260" width="900" height="60" fill="#8FC7D6" stroke="#3A2A22" stroke-width="4"/>
+  <rect x="130" y="60" width="220" height="26" fill="#FFF6E5" stroke="#3A2A22" stroke-width="4" rx="4"/>
+  <rect x="550" y="60" width="220" height="26" fill="#FFF6E5" stroke="#3A2A22" stroke-width="4" rx="4"/>
+  <rect x="133" y="63" width="120" height="20" fill="#B8352B" rx="3"/>
+  <rect x="553" y="63" width="120" height="20" fill="#B8352B" rx="3"/>
+  <line x1="240" y1="46" x2="240" y2="96" stroke="#3A2A22" stroke-width="3"/>
+  <line x1="660" y1="46" x2="660" y2="96" stroke="#3A2A22" stroke-width="3"/>
+  <circle cx="210" cy="212" r="22" fill="#1A1918"/>
+  <circle cx="690" cy="212" r="22" fill="#6E6A61"/>
+  <rect x="300" y="170" width="300" height="40" fill="#8C5A3C" stroke="#3A2A22" stroke-width="4" rx="20"/>
+  <rect x="790" y="60" width="44" height="200" fill="#8FC7D6" stroke="#3A2A22" stroke-width="4" rx="6"/>
+  <text x="240" y="126" font-size="22" text-anchor="middle" fill="#3A2A22">左推力</text>
+  <text x="660" y="126" font-size="22" text-anchor="middle" fill="#3A2A22">右推力</text>
+  <text x="812" y="46" font-size="22" text-anchor="middle" fill="#3A2A22">石门</text>
+  <text x="450" y="300" font-size="24" text-anchor="middle" fill="#3A2A22">两根推力条要齐；一个人使劲过头，墨木会翻</text>
+</svg>

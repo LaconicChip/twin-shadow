@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 320" font-family="'Songti SC','STSong','SimSun',serif">
+  <text x="230" y="70" font-size="26" text-anchor="middle" fill="#3A2A22">不走近看，块块都像实的</text>
+  <g transform="translate(60 100)">
+    <rect x="0" y="40" width="130" height="24" fill="#8FC7D6" stroke="#3A2A22" stroke-width="4" rx="12"/>
+    <rect x="180" y="40" width="130" height="24" fill="#8FC7D6" stroke="#3A2A22" stroke-width="4" rx="12"/>
+    <rect x="90" y="130" width="130" height="24" fill="#8FC7D6" stroke="#3A2A22" stroke-width="4" rx="12"/>
+  </g>
+  <text x="670" y="70" font-size="26" text-anchor="middle" fill="#3A2A22">影二走近报位后</text>
+  <g transform="translate(500 100)">
+    <rect x="0" y="40" width="130" height="24" fill="#FFF6E5" stroke="#3A2A22" stroke-width="4" rx="12"/>
+    <text x="150" y="62" font-size="34" fill="#B8352B">✓</text>
+    <rect x="180" y="40" width="130" height="24" fill="none" stroke="#B8352B" stroke-width="2" stroke-dasharray="8 8" rx="12"/>
+    <text x="330" y="62" font-size="28" fill="#B8352B">×</text>
+    <rect x="90" y="130" width="130" height="24" fill="#FFF6E5" stroke="#3A2A22" stroke-width="4" rx="12"/>
+    <text x="240" y="152" font-size="34" fill="#B8352B">✓</text>
+    <circle cx="245" cy="200" r="20" fill="#1A1918"/>
+    <text x="245" y="248" font-size="22" text-anchor="middle" fill="#1A1918">影二</text>
+  </g>
+  <rect x="0" y="290" width="900" height="30" fill="#A8B8B2" opacity="0.4"/>
+</svg>

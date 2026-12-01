@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 320" font-family="'Songti SC','STSong','SimSun',serif">
+  <rect x="0" y="250" width="300" height="70" fill="#1A1918" opacity="0.8" rx="4"/>
+  <rect x="640" y="250" width="260" height="70" fill="#1A1918" opacity="0.8" rx="4"/>
+  <rect x="300" y="290" width="340" height="30" fill="#A8B8B2" opacity="0.4"/>
+  <path d="M470 20 V70" stroke="#6E6A61" stroke-width="6"/>
+  <circle cx="470" cy="76" r="10" fill="#B8352B"/>
+  <path d="M380 250 A170 170 0 0 1 560 250" fill="none" stroke="#6E6A61" stroke-width="2" stroke-dasharray="8 10"/>
+  <line x1="470" y1="86" x2="410" y2="200" stroke="#1A1918" stroke-width="3"/>
+  <circle cx="410" cy="214" r="16" fill="#1A1918"/>
+  <rect x="382" y="110" width="14" height="22" fill="#B8352B"/>
+  <line x1="200" y1="250" x2="200" y2="170" stroke="#1A1918" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="200" cy="162" r="14" fill="#F3EAD7" stroke="#1A1918" stroke-width="3"/>
+  <text x="200" y="140" font-size="24" text-anchor="middle" fill="#B8352B">锚</text>
+  <line x1="700" y1="250" x2="700" y2="190" stroke="#1A1918" stroke-width="8"/>
+  <circle cx="700" cy="182" r="12" fill="#F3EAD7" stroke="#1A1918" stroke-width="3"/>
+  <text x="700" y="160" font-size="24" text-anchor="middle" fill="#B8352B">系</text>
+  <text x="450" y="312" font-size="22" text-anchor="middle" fill="#6E6A61">抓稳锚点，绳子才吃得上力；到对岸记得系绳</text>
+</svg>

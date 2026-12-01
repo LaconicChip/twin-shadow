@@ -1,0 +1,3497 @@
+{
+  "normalLevelPool": [
+    {
+      "id": "01",
+      "stage": 1,
+      "artStyle": "ink",
+      "name": "墨桥低昂",
+      "mechanicFamily": "配重桥",
+      "coopType": "relay",
+      "difficulty": "低",
+      "terrainBlocks": [
+        {
+          "x": 0,
+          "y": 820,
+          "w": 620,
+          "h": 260,
+          "type": "solid",
+          "label": "左岸"
+        },
+        {
+          "x": 1120,
+          "y": 820,
+          "w": 800,
+          "h": 260,
+          "type": "solid",
+          "label": "右岸"
+        },
+        {
+          "x": 620,
+          "y": 860,
+          "w": 500,
+          "h": 220,
+          "type": "water",
+          "label": "墨江"
+        },
+        {
+          "x": 1300,
+          "y": 720,
+          "w": 12,
+          "h": 100,
+          "type": "solid",
+          "label": "墨缸左壁"
+        },
+        {
+          "x": 1392,
+          "y": 720,
+          "w": 12,
+          "h": 100,
+          "type": "solid",
+          "label": "墨缸右壁"
+        },
+        {
+          "x": 1300,
+          "y": 812,
+          "w": 104,
+          "h": 8,
+          "type": "solid",
+          "label": "墨缸底"
+        },
+        {
+          "x": 1440,
+          "y": 760,
+          "w": 130,
+          "h": 60,
+          "type": "solid",
+          "label": "石阶"
+        },
+        {
+          "x": 1580,
+          "y": 700,
+          "w": 300,
+          "h": 120,
+          "type": "solid",
+          "label": "印台"
+        }
+      ],
+      "mechanismParams": {
+        "kind": "seesaw",
+        "seesawPivotX": 870,
+        "maxTiltDeg": 28,
+        "bridge": {
+          "x": 620,
+          "y": 820,
+          "w": 500,
+          "h": 18,
+          "hingeX": 1120
+        },
+        "plates": {
+          "left": {
+            "x": 470,
+            "y": 800,
+            "w": 150,
+            "h": 20
+          },
+          "right": {
+            "x": 1120,
+            "y": 800,
+            "w": 120,
+            "h": 20
+          }
+        },
+        "spring": {
+          "x": 1180,
+          "y": 800,
+          "w": 54,
+          "h": 20
+        },
+        "inkpot": {
+          "x": 1312,
+          "y": 720,
+          "w": 80,
+          "h": 92
+        },
+        "seal": {
+          "x": 1580,
+          "y": 700,
+          "w": 300,
+          "h": 120
+        }
+      },
+      "spawn": {
+        "A": [
+          200,
+          820
+        ],
+        "B": [
+          100,
+          820
+        ]
+      },
+      "goal": {
+        "type": "bothInZone",
+        "zone": {
+          "x": 1580,
+          "y": 700,
+          "w": 300,
+          "h": 120
+        },
+        "label": "右岸印章台",
+        "mark": [
+          1720,
+          700
+        ]
+      },
+      "decor": [
+        {
+          "type": "oxWeight",
+          "x": 520,
+          "y": 770
+        },
+        {
+          "type": "sealRing",
+          "x": 1830,
+          "y": 664
+        },
+        {
+          "type": "reed",
+          "x": 900,
+          "y": 980
+        },
+        {
+          "type": "stone",
+          "x": 1000,
+          "y": 1000
+        },
+        {
+          "type": "lantern",
+          "x": 1500,
+          "y": 690
+        },
+        {
+          "type": "bamboo",
+          "x": 1880,
+          "y": 800
+        }
+      ],
+      "memeTags": [
+        "素材:牛来",
+        "音效:咕咕嘎嘎",
+        "文案:当个事儿办"
+      ],
+      "richLayer": [
+        "F1",
+        "F3",
+        "F7"
+      ],
+      "failPoseMap": {
+        "fall": "湿纸摊平"
+      },
+      "teachImageRef": "assets/teach/01.svg",
+      "rhythmRole": "普通",
+      "soloPath": [
+        "A 站上牛头配重压桥",
+        "Tab 切 B 走过桥",
+        "B 站上远端踏板",
+        "Tab 切回 A 起身过桥"
+      ],
+      "failCondition": "任一角色落水或中机关 3 次；第 3 次本关重来"
+    },
+    {
+      "id": "03",
+      "stage": 1,
+      "artStyle": "cartoon",
+      "name": "一声令下",
+      "mechanicFamily": "时序同步",
+      "coopType": "sync",
+      "difficulty": "低",
+      "terrainBlocks": [
+        {
+          "x": 0,
+          "y": 880,
+          "w": 720,
+          "h": 200,
+          "type": "solid",
+          "label": "左台"
+        },
+        {
+          "x": 720,
+          "y": 920,
+          "w": 300,
+          "h": 160,
+          "type": "water",
+          "label": "墨池"
+        },
+        {
+          "x": 1020,
+          "y": 880,
+          "w": 900,
+          "h": 200,
+          "type": "solid",
+          "label": "右台"
+        },
+        {
+          "x": 720,
+          "y": 880,
+          "w": 300,
+          "h": 20,
+          "type": "solid",
+          "label": "石桥"
+        },
+        {
+          "x": 1920,
+          "y": 880,
+          "w": 400,
+          "h": 200,
+          "type": "solid",
+          "label": "平台"
+        },
+        {
+          "x": 2050,
+          "y": 860,
+          "w": 130,
+          "h": 20,
+          "type": "spike",
+          "label": "竹刺"
+        },
+        {
+          "x": 2320,
+          "y": 920,
+          "w": 880,
+          "h": 160,
+          "type": "water",
+          "label": "镜河"
+        },
+        {
+          "x": 2360,
+          "y": 820,
+          "w": 150,
+          "h": 20,
+          "type": "oneway",
+          "label": "下层镜桥"
+        },
+        {
+          "x": 2560,
+          "y": 820,
+          "w": 150,
+          "h": 20,
+          "type": "oneway",
+          "label": "下层镜桥"
+        },
+        {
+          "x": 2760,
+          "y": 820,
+          "w": 150,
+          "h": 20,
+          "type": "oneway",
+          "label": "下层镜桥"
+        },
+        {
+          "x": 2940,
+          "y": 820,
+          "w": 150,
+          "h": 20,
+          "type": "oneway",
+          "label": "下层镜桥"
+        },
+        {
+          "x": 2460,
+          "y": 740,
+          "w": 150,
+          "h": 20,
+          "type": "oneway",
+          "label": "上层镜桥"
+        },
+        {
+          "x": 2660,
+          "y": 740,
+          "w": 150,
+          "h": 20,
+          "type": "oneway",
+          "label": "上层镜桥"
+        },
+        {
+          "x": 2860,
+          "y": 740,
+          "w": 150,
+          "h": 20,
+          "type": "oneway",
+          "label": "上层镜桥"
+        },
+        {
+          "x": 3060,
+          "y": 740,
+          "w": 120,
+          "h": 20,
+          "type": "oneway",
+          "label": "上层镜桥"
+        },
+        {
+          "x": 3200,
+          "y": 880,
+          "w": 600,
+          "h": 200,
+          "type": "solid",
+          "label": "平台"
+        }
+      ],
+      "mechanismParams": {
+        "kind": "syncDoor",
+        "plates": [
+          {
+            "id": "L",
+            "x": 340,
+            "y": 860,
+            "w": 180,
+            "h": 20
+          },
+          {
+            "id": "R",
+            "x": 1140,
+            "y": 860,
+            "w": 180,
+            "h": 20
+          }
+        ],
+        "window": 0.8,
+        "hold": 4,
+        "door": {
+          "x": 1560,
+          "y": 480,
+          "w": 40,
+          "h": 400,
+          "openW": 40
+        },
+        "spring": {
+          "x": 1420,
+          "y": 860,
+          "w": 50,
+          "h": 20
+        }
+      },
+      "spawn": {
+        "A": [
+          200,
+          880
+        ],
+        "B": [
+          1080,
+          880
+        ]
+      },
+      "goal": {
+        "type": "bothInZone",
+        "zone": {
+          "x": 3540,
+          "y": 680,
+          "w": 220,
+          "h": 200
+        },
+        "label": "门后石台",
+        "mark": [
+          3650,
+          880
+        ]
+      },
+      "decor": [
+        {
+          "type": "footprint",
+          "x": 620,
+          "y": 860
+        },
+        {
+          "type": "sealRing",
+          "x": 1820,
+          "y": 760
+        },
+        {
+          "type": "doubao",
+          "x": 450,
+          "y": 850
+        },
+        {
+          "type": "lantern",
+          "x": 1300,
+          "y": 860
+        },
+        {
+          "type": "stone",
+          "x": 760,
+          "y": 1040
+        }
+      ],
+      "memeTags": [
+        "素材:闪身步",
+        "音效:疯狂的鸽子",
+        "文案:我要验牌"
+      ],
+      "richLayer": [
+        "F1",
+        "F3",
+        "F4",
+        "F7"
+      ],
+      "failPoseMap": {
+        "fall": "湿纸摊平"
+      },
+      "teachImageRef": "assets/teach/03.svg",
+      "rhythmRole": "普通",
+      "soloPath": [
+        "A 踩左板",
+        "Tab 切 B 在 4 秒内踩右板",
+        "门开",
+        "两人依次过门"
+      ],
+      "failCondition": "任一角色落水或中机关 3 次；第 3 次本关重来",
+      "worldWidth": 3800
+    },
+    {
+      "id": "07",
+      "stage": 1,
+      "artStyle": "pixel",
+      "name": "我身作舟",
+      "mechanicFamily": "变形接管",
+      "coopType": "relay",
+      "difficulty": "低",
+      "terrainBlocks": [
+        {
+          "x": 0,
+          "y": 820,
+          "w": 780,
+          "h": 260,
+          "type": "solid",
+          "label": "左岸"
+        },
+        {
+          "x": 780,
+          "y": 860,
+          "w": 480,
+          "h": 220,
+          "type": "water",
+          "label": "深墨沟"
+        },
+        {
+          "x": 1260,
+          "y": 820,
+          "w": 660,
+          "h": 260,
+          "type": "solid",
+          "label": "右岸"
+        },
+        {
+          "x": 980,
+          "y": 760,
+          "w": 110,
+          "h": 160,
+          "type": "solid",
+          "label": "中柱"
+        },
+        {
+          "x": 1920,
+          "y": 820,
+          "w": 380,
+          "h": 260,
+          "type": "solid",
+          "label": "平台"
+        },
+        {
+          "x": 2050,
+          "y": 800,
+          "w": 130,
+          "h": 20,
+          "type": "spike",
+          "label": "竹刺"
+        },
+        {
+          "x": 2300,
+          "y": 860,
+          "w": 1000,
+          "h": 220,
+          "type": "water",
+          "label": "索桥河"
+        },
+        {
+          "x": 2360,
+          "y": 740,
+          "w": 200,
+          "h": 20,
+          "type": "oneway",
+          "label": "索桥"
+        },
+        {
+          "x": 2600,
+          "y": 660,
+          "w": 160,
+          "h": 20,
+          "type": "oneway",
+          "label": "索桥"
+        },
+        {
+          "x": 2780,
+          "y": 740,
+          "w": 160,
+          "h": 20,
+          "type": "oneway",
+          "label": "索桥"
+        },
+        {
+          "x": 2980,
+          "y": 660,
+          "w": 180,
+          "h": 20,
+          "type": "oneway",
+          "label": "索桥"
+        },
+        {
+          "x": 3180,
+          "y": 740,
+          "w": 120,
+          "h": 20,
+          "type": "oneway",
+          "label": "索桥"
+        },
+        {
+          "x": 3300,
+          "y": 820,
+          "w": 500,
+          "h": 260,
+          "type": "solid",
+          "label": "平台"
+        }
+      ],
+      "mechanismParams": {
+        "kind": "morph",
+        "pad": {
+          "x": 620,
+          "y": 800,
+          "w": 150,
+          "h": 20
+        },
+        "switch": {
+          "x": 1300,
+          "y": 800,
+          "w": 140,
+          "h": 20
+        },
+        "span": 250,
+        "plankH": 28,
+        "out": [
+          1480,
+          820
+        ]
+      },
+      "spawn": {
+        "A": [
+          300,
+          820
+        ],
+        "B": [
+          180,
+          820
+        ]
+      },
+      "goal": {
+        "type": "bothInZone",
+        "zone": {
+          "x": 3540,
+          "y": 620,
+          "w": 220,
+          "h": 200
+        },
+        "label": "右岸灯塔",
+        "mark": [
+          3650,
+          820
+        ]
+      },
+      "decor": [
+        {
+          "type": "sealRing",
+          "x": 1760,
+          "y": 748
+        },
+        {
+          "type": "catFace",
+          "x": 500,
+          "y": 770
+        },
+        {
+          "type": "stone",
+          "x": 1060,
+          "y": 940
+        },
+        {
+          "type": "reed",
+          "x": 900,
+          "y": 990
+        },
+        {
+          "type": "lantern",
+          "x": 1500,
+          "y": 806
+        }
+      ],
+      "memeTags": [
+        "素材:奶娃",
+        "音效:咕咕嘎嘎",
+        "文案:规矩不能坏"
+      ],
+      "richLayer": [
+        "F1",
+        "F7"
+      ],
+      "failPoseMap": {
+        "fall": "湿纸摊平"
+      },
+      "teachImageRef": "assets/teach/07.svg",
+      "rhythmRole": "普通",
+      "soloPath": [
+        "A 站上化形台按互动",
+        "Tab 切 B 踩桥板过沟",
+        "B 按右岸开关",
+        "A 被拉到右岸"
+      ],
+      "failCondition": "任一角色落水或中机关 3 次；第 3 次本关重来",
+      "worldWidth": 3800
+    },
+    {
+      "id": "02",
+      "stage": 2,
+      "artStyle": "pixel",
+      "name": "举案齐眉",
+      "mechanicFamily": "双人抬箱",
+      "coopType": "sync",
+      "difficulty": "中",
+      "terrainBlocks": [
+        {
+          "x": 0,
+          "y": 880,
+          "w": 700,
+          "h": 200,
+          "type": "solid",
+          "label": "左台"
+        },
+        {
+          "x": 700,
+          "y": 880,
+          "w": 520,
+          "h": 24,
+          "type": "solid",
+          "label": "窄桥"
+        },
+        {
+          "x": 700,
+          "y": 920,
+          "w": 520,
+          "h": 160,
+          "type": "water",
+          "label": "桥下墨河"
+        },
+        {
+          "x": 1220,
+          "y": 880,
+          "w": 700,
+          "h": 200,
+          "type": "solid",
+          "label": "右台"
+        },
+        {
+          "x": 1920,
+          "y": 880,
+          "w": 460,
+          "h": 200,
+          "type": "solid",
+          "label": "平台"
+        },
+        {
+          "x": 2050,
+          "y": 860,
+          "w": 130,
+          "h": 20,
+          "type": "spike",
+          "label": "竹刺"
+        },
+        {
+          "x": 2380,
+          "y": 710,
+          "w": 200,
+          "h": 90,
+          "type": "solid",
+          "label": "货舱低梁"
+        },
+        {
+          "x": 2400,
+          "y": 880,
+          "w": 300,
+          "h": 200,
+          "type": "solid",
+          "label": "平台"
+        },
+        {
+          "x": 2700,
+          "y": 810,
+          "w": 120,
+          "h": 70,
+          "type": "solid",
+          "label": "货箱"
+        },
+        {
+          "x": 2820,
+          "y": 740,
+          "w": 120,
+          "h": 140,
+          "type": "solid",
+          "label": "货箱"
+        },
+        {
+          "x": 2940,
+          "y": 670,
+          "w": 240,
+          "h": 210,
+          "type": "solid",
+          "label": "货箱高台"
+        },
+        {
+          "x": 3180,
+          "y": 920,
+          "w": 220,
+          "h": 160,
+          "type": "water",
+          "label": "墨河"
+        },
+        {
+          "x": 3260,
+          "y": 810,
+          "w": 80,
+          "h": 170,
+          "type": "solid",
+          "label": "落脚石"
+        },
+        {
+          "x": 3400,
+          "y": 880,
+          "w": 400,
+          "h": 200,
+          "type": "solid",
+          "label": "平台"
+        }
+      ],
+      "mechanismParams": {
+        "kind": "carry",
+        "box": {
+          "x": 430,
+          "y": 790,
+          "w": 110,
+          "h": 90
+        },
+        "counter": {
+          "x": 180,
+          "y": 860,
+          "w": 150,
+          "h": 20
+        },
+        "plate": {
+          "x": 1460,
+          "y": 860,
+          "w": 160,
+          "h": 20
+        },
+        "door": {
+          "x": 1680,
+          "y": 480,
+          "w": 40,
+          "h": 400
+        },
+        "tiltTime": 1.4
+      },
+      "spawn": {
+        "A": [
+          300,
+          880
+        ],
+        "B": [
+          110,
+          880
+        ]
+      },
+      "goal": {
+        "type": "bothInZone",
+        "zone": {
+          "x": 3540,
+          "y": 680,
+          "w": 220,
+          "h": 200
+        },
+        "label": "门后案台",
+        "mark": [
+          3650,
+          880
+        ],
+        "requires": "done"
+      },
+      "decor": [
+        {
+          "type": "doubao",
+          "x": 1620,
+          "y": 850
+        },
+        {
+          "type": "sealRing",
+          "x": 1850,
+          "y": 800
+        },
+        {
+          "type": "stone",
+          "x": 820,
+          "y": 960
+        },
+        {
+          "type": "reed",
+          "x": 900,
+          "y": 1000
+        },
+        {
+          "type": "lantern",
+          "x": 1360,
+          "y": 860
+        }
+      ],
+      "memeTags": [
+        "素材:功夫小猫",
+        "音效:功夫小猫",
+        "文案:规矩不能坏"
+      ],
+      "richLayer": [
+        "F1",
+        "F7"
+      ],
+      "failPoseMap": {
+        "fall": "湿纸摊平"
+      },
+      "teachImageRef": "assets/teach/02.svg",
+      "rhythmRole": "汇合点",
+      "soloPath": [
+        "A 按互动扛起箱子",
+        "Tab 切 B 站上配重板",
+        "Tab 切回 A 走过窄桥放箱",
+        "两人从开门处汇合"
+      ],
+      "failCondition": "任一角色落水或中机关 3 次；第 3 次本关重来",
+      "worldWidth": 3800
+    },
+    {
+      "id": "05",
+      "stage": 2,
+      "artStyle": "ink",
+      "name": "甩袖过江",
+      "mechanicFamily": "摆荡牵引",
+      "coopType": "relay",
+      "difficulty": "中",
+      "terrainBlocks": [
+        {
+          "x": 0,
+          "y": 820,
+          "w": 560,
+          "h": 260,
+          "type": "solid",
+          "label": "左岸"
+        },
+        {
+          "x": 560,
+          "y": 860,
+          "w": 640,
+          "h": 220,
+          "type": "water",
+          "label": "深渊"
+        },
+        {
+          "x": 1200,
+          "y": 820,
+          "w": 720,
+          "h": 260,
+          "type": "solid",
+          "label": "右岸"
+        },
+        {
+          "x": 1920,
+          "y": 820,
+          "w": 400,
+          "h": 260,
+          "type": "solid",
+          "label": "平台"
+        },
+        {
+          "x": 2320,
+          "y": 860,
+          "w": 880,
+          "h": 220,
+          "type": "water",
+          "label": "渡河"
+        },
+        {
+          "x": 2700,
+          "y": 780,
+          "w": 500,
+          "h": 22,
+          "type": "mover",
+          "axis": "x",
+          "range": 250,
+          "speed": 0.9,
+          "phase": 0,
+          "label": "摆渡浮排"
+        },
+        {
+          "x": 3200,
+          "y": 820,
+          "w": 600,
+          "h": 260,
+          "type": "solid",
+          "label": "平台"
+        }
+      ],
+      "mechanismParams": {
+        "kind": "rope",
+        "rope": {
+          "pivotX": 930,
+          "pivotY": 383,
+          "len": 450,
+          "ampDeg": 40
+        },
+        "anchor": {
+          "x": 300,
+          "y": 800,
+          "w": 150,
+          "h": 20,
+          "postX": 370
+        },
+        "tie": {
+          "x": 1240,
+          "y": 800,
+          "w": 130,
+          "h": 20
+        },
+        "grabRange": 190
+      },
+      "spawn": {
+        "A": [
+          220,
+          820
+        ],
+        "B": [
+          110,
+          820
+        ]
+      },
+      "goal": {
+        "type": "bothInZone",
+        "zone": {
+          "x": 3540,
+          "y": 620,
+          "w": 220,
+          "h": 200
+        },
+        "label": "对岸柳台",
+        "mark": [
+          3650,
+          820
+        ]
+      },
+      "decor": [
+        {
+          "type": "footprint",
+          "x": 480,
+          "y": 800
+        },
+        {
+          "type": "sealRing",
+          "x": 1820,
+          "y": 748
+        },
+        {
+          "type": "bamboo",
+          "x": 1420,
+          "y": 800
+        },
+        {
+          "type": "stone",
+          "x": 700,
+          "y": 980
+        }
+      ],
+      "memeTags": [
+        "素材:闪身步",
+        "音效:科目三",
+        "文案:爱你老己"
+      ],
+      "richLayer": [
+        "F1",
+        "F7"
+      ],
+      "failPoseMap": {
+        "fall": "湿纸摊平"
+      },
+      "teachImageRef": "assets/teach/05.svg",
+      "rhythmRole": "分离点",
+      "soloPath": [
+        "A 按住抓锚固定绳子",
+        "Tab 切 B 抓绳荡到对岸系绳",
+        "Tab 切回 A 松锚荡过去",
+        "两人到柳台"
+      ],
+      "failCondition": "任一角色落水或中机关 3 次；第 3 次本关重来",
+      "worldWidth": 3800
+    },
+    {
+      "id": "08",
+      "stage": 2,
+      "artStyle": "cartoon",
+      "name": "滚作一团",
+      "mechanicFamily": "合体",
+      "coopType": "sync",
+      "difficulty": "低",
+      "terrainBlocks": [
+        {
+          "x": 0,
+          "y": 880,
+          "w": 1920,
+          "h": 200,
+          "type": "solid",
+          "label": "石台"
+        },
+        {
+          "x": 720,
+          "y": 860,
+          "w": 480,
+          "h": 20,
+          "type": "spike",
+          "label": "尖刺"
+        },
+        {
+          "x": 660,
+          "y": 500,
+          "w": 600,
+          "h": 70,
+          "type": "solid",
+          "label": "矮顶"
+        },
+        {
+          "x": 1920,
+          "y": 880,
+          "w": 280,
+          "h": 200,
+          "type": "solid",
+          "label": "平台"
+        },
+        {
+          "x": 2200,
+          "y": 740,
+          "w": 300,
+          "h": 140,
+          "type": "solid",
+          "label": "滚坡"
+        },
+        {
+          "x": 2340,
+          "y": 720,
+          "w": 120,
+          "h": 20,
+          "type": "spike",
+          "label": "坡刺"
+        },
+        {
+          "x": 2500,
+          "y": 810,
+          "w": 300,
+          "h": 70,
+          "type": "solid",
+          "label": "滚坡"
+        },
+        {
+          "x": 2700,
+          "y": 790,
+          "w": 80,
+          "h": 20,
+          "type": "spike",
+          "label": "坡刺"
+        },
+        {
+          "x": 2800,
+          "y": 880,
+          "w": 400,
+          "h": 200,
+          "type": "solid",
+          "label": "平台"
+        },
+        {
+          "x": 3200,
+          "y": 920,
+          "w": 220,
+          "h": 160,
+          "type": "water",
+          "label": "墨河"
+        },
+        {
+          "x": 3290,
+          "y": 810,
+          "w": 80,
+          "h": 170,
+          "type": "solid",
+          "label": "落脚石"
+        },
+        {
+          "x": 3420,
+          "y": 880,
+          "w": 380,
+          "h": 200,
+          "type": "solid",
+          "label": "平台"
+        }
+      ],
+      "mechanismParams": {
+        "kind": "merge",
+        "startCircle": {
+          "x": 580,
+          "y": 880
+        },
+        "endCircle": {
+          "x": 1260,
+          "y": 880
+        },
+        "radius": 40,
+        "limit": 2.5,
+        "spikes": {
+          "x": 720,
+          "y": 860,
+          "w": 480,
+          "h": 20
+        },
+        "spring": {
+          "x": 1360,
+          "y": 860,
+          "w": 50,
+          "h": 20
+        }
+      },
+      "spawn": {
+        "A": [
+          500,
+          880
+        ],
+        "B": [
+          620,
+          880
+        ]
+      },
+      "goal": {
+        "type": "bothInZone",
+        "zone": {
+          "x": 3540,
+          "y": 680,
+          "w": 220,
+          "h": 200
+        },
+        "label": "终点圈",
+        "mark": [
+          3650,
+          880
+        ]
+      },
+      "decor": [
+        {
+          "type": "catFace",
+          "x": 420,
+          "y": 840
+        },
+        {
+          "type": "sealRing",
+          "x": 1780,
+          "y": 800
+        },
+        {
+          "type": "lantern",
+          "x": 1400,
+          "y": 860
+        },
+        {
+          "type": "stone",
+          "x": 1000,
+          "y": 830
+        }
+      ],
+      "memeTags": [
+        "素材:喵脆角小猫",
+        "音效:科目三",
+        "文案:哭哭马"
+      ],
+      "richLayer": [
+        "F1",
+        "F3",
+        "F7"
+      ],
+      "failPoseMap": {
+        "fall": "湿纸摊平"
+      },
+      "teachImageRef": "assets/teach/08.svg",
+      "rhythmRole": "汇合点",
+      "soloPath": [
+        "两人在起点圈按互动合体",
+        "合体球滚过尖刺带",
+        "到终点圈按跳解粘",
+        "两人走进终点"
+      ],
+      "failCondition": "任一角色落水或中机关 3 次；第 3 次本关重来",
+      "worldWidth": 3800
+    },
+    {
+      "id": "06",
+      "stage": 3,
+      "artStyle": "cartoon",
+      "name": "镜花水月",
+      "mechanicFamily": "信息差",
+      "coopType": "parallel",
+      "difficulty": "中",
+      "terrainBlocks": [
+        {
+          "x": 0,
+          "y": 820,
+          "w": 520,
+          "h": 260,
+          "type": "solid",
+          "label": "左岸"
+        },
+        {
+          "x": 520,
+          "y": 860,
+          "w": 880,
+          "h": 220,
+          "type": "water",
+          "label": "忘川"
+        },
+        {
+          "x": 1400,
+          "y": 820,
+          "w": 520,
+          "h": 260,
+          "type": "solid",
+          "label": "右岸"
+        },
+        {
+          "x": 560,
+          "y": 760,
+          "w": 150,
+          "h": 24,
+          "type": "float",
+          "real": true,
+          "label": "实台一"
+        },
+        {
+          "x": 720,
+          "y": 860,
+          "w": 120,
+          "h": 24,
+          "type": "float",
+          "real": false,
+          "label": "虚台一"
+        },
+        {
+          "x": 840,
+          "y": 790,
+          "w": 150,
+          "h": 24,
+          "type": "float",
+          "real": true,
+          "label": "实台二"
+        },
+        {
+          "x": 1000,
+          "y": 860,
+          "w": 120,
+          "h": 24,
+          "type": "float",
+          "real": false,
+          "label": "虚台二"
+        },
+        {
+          "x": 1120,
+          "y": 770,
+          "w": 150,
+          "h": 24,
+          "type": "float",
+          "real": true,
+          "label": "实台三"
+        },
+        {
+          "x": 1920,
+          "y": 820,
+          "w": 330,
+          "h": 260,
+          "type": "solid",
+          "label": "平台"
+        },
+        {
+          "x": 2250,
+          "y": 860,
+          "w": 1150,
+          "h": 220,
+          "type": "water",
+          "label": "虚河"
+        },
+        {
+          "x": 2380,
+          "y": 760,
+          "w": 150,
+          "h": 20,
+          "type": "float",
+          "real": true,
+          "label": "实台"
+        },
+        {
+          "x": 2580,
+          "y": 760,
+          "w": 150,
+          "h": 20,
+          "type": "float",
+          "real": false,
+          "label": "虚台"
+        },
+        {
+          "x": 2780,
+          "y": 760,
+          "w": 150,
+          "h": 20,
+          "type": "float",
+          "real": true,
+          "label": "实台"
+        },
+        {
+          "x": 2980,
+          "y": 760,
+          "w": 150,
+          "h": 20,
+          "type": "float",
+          "real": false,
+          "label": "虚台"
+        },
+        {
+          "x": 3180,
+          "y": 760,
+          "w": 150,
+          "h": 20,
+          "type": "float",
+          "real": true,
+          "label": "实台"
+        },
+        {
+          "x": 3400,
+          "y": 820,
+          "w": 400,
+          "h": 260,
+          "type": "solid",
+          "label": "平台"
+        }
+      ],
+      "mechanismParams": {
+        "kind": "ghost",
+        "reader": "B",
+        "revealRadius": 220,
+        "hangTime": 0.8
+      },
+      "spawn": {
+        "A": [
+          260,
+          820
+        ],
+        "B": [
+          140,
+          820
+        ]
+      },
+      "goal": {
+        "type": "bothInZone",
+        "zone": {
+          "x": 3540,
+          "y": 620,
+          "w": 220,
+          "h": 200
+        },
+        "label": "对岸灯台",
+        "mark": [
+          3650,
+          820
+        ]
+      },
+      "decor": [
+        {
+          "type": "catFace",
+          "x": 980,
+          "y": 610
+        },
+        {
+          "type": "sealRing",
+          "x": 1820,
+          "y": 750
+        },
+        {
+          "type": "lantern",
+          "x": 470,
+          "y": 800
+        },
+        {
+          "type": "reed",
+          "x": 1000,
+          "y": 1000
+        }
+      ],
+      "memeTags": [
+        "素材:喵脆角小猫",
+        "音效:雪山救狐狸",
+        "文案:我要验牌"
+      ],
+      "richLayer": [
+        "F1",
+        "F5",
+        "F7"
+      ],
+      "failPoseMap": {
+        "fall": "湿纸摊平"
+      },
+      "teachImageRef": "assets/teach/06.svg",
+      "rhythmRole": "分离点",
+      "soloPath": [
+        "Tab 切 B 走近读虚影",
+        "Tab 切 A 按实台位置跳",
+        "中途再切 B 复核",
+        "两人到对岸"
+      ],
+      "failCondition": "任一角色落水或中机关 3 次；第 3 次本关重来",
+      "worldWidth": 3800
+    },
+    {
+      "id": "09",
+      "stage": 3,
+      "artStyle": "pixel",
+      "name": "传灯录",
+      "mechanicFamily": "传送接力",
+      "coopType": "relay",
+      "difficulty": "中",
+      "terrainBlocks": [
+        {
+          "x": 0,
+          "y": 880,
+          "w": 1100,
+          "h": 200,
+          "type": "solid",
+          "label": "下城"
+        },
+        {
+          "x": 1300,
+          "y": 460,
+          "w": 620,
+          "h": 40,
+          "type": "solid",
+          "label": "高台"
+        },
+        {
+          "x": 1920,
+          "y": 460,
+          "w": 380,
+          "h": 40,
+          "type": "solid",
+          "label": "塔顶"
+        },
+        {
+          "x": 2300,
+          "y": 460,
+          "w": 120,
+          "h": 40,
+          "type": "gap",
+          "label": "断口"
+        },
+        {
+          "x": 2420,
+          "y": 460,
+          "w": 340,
+          "h": 40,
+          "type": "solid",
+          "label": "塔顶"
+        },
+        {
+          "x": 2760,
+          "y": 460,
+          "w": 120,
+          "h": 40,
+          "type": "gap",
+          "label": "断口"
+        },
+        {
+          "x": 2880,
+          "y": 460,
+          "w": 340,
+          "h": 40,
+          "type": "solid",
+          "label": "塔顶"
+        },
+        {
+          "x": 3220,
+          "y": 460,
+          "w": 120,
+          "h": 40,
+          "type": "gap",
+          "label": "断口"
+        },
+        {
+          "x": 3340,
+          "y": 460,
+          "w": 260,
+          "h": 40,
+          "type": "solid",
+          "label": "塔顶"
+        }
+      ],
+      "mechanismParams": {
+        "kind": "teleport",
+        "holder": {
+          "x": 280,
+          "y": 860,
+          "w": 150,
+          "h": 20
+        },
+        "portalIn": {
+          "x": 820,
+          "y": 820,
+          "w": 100,
+          "h": 60
+        },
+        "portalOut": {
+          "x": 1420,
+          "y": 460
+        },
+        "latch": {
+          "x": 1520,
+          "y": 440,
+          "w": 110,
+          "h": 20
+        },
+        "tolerance": 1.5,
+        "pairs": [
+          {
+            "in": {
+              "x": 820,
+              "y": 820,
+              "w": 100,
+              "h": 60
+            },
+            "out": {
+              "x": 1420,
+              "y": 460
+            }
+          },
+          {
+            "in": {
+              "x": 2080,
+              "y": 400,
+              "w": 100,
+              "h": 60
+            },
+            "out": {
+              "x": 2520,
+              "y": 460
+            }
+          },
+          {
+            "in": {
+              "x": 2560,
+              "y": 400,
+              "w": 100,
+              "h": 60
+            },
+            "out": {
+              "x": 3000,
+              "y": 460
+            }
+          },
+          {
+            "in": {
+              "x": 3060,
+              "y": 400,
+              "w": 100,
+              "h": 60
+            },
+            "out": {
+              "x": 3380,
+              "y": 460
+            }
+          }
+        ]
+      },
+      "spawn": {
+        "A": [
+          200,
+          880
+        ],
+        "B": [
+          80,
+          880
+        ]
+      },
+      "goal": {
+        "type": "bothInZone",
+        "zone": {
+          "x": 3340,
+          "y": 260,
+          "w": 220,
+          "h": 200
+        },
+        "label": "高台灯楼",
+        "mark": [
+          3450,
+          460
+        ]
+      },
+      "decor": [
+        {
+          "type": "doubao",
+          "x": 1600,
+          "y": 450
+        },
+        {
+          "type": "sealRing",
+          "x": 1860,
+          "y": 400
+        },
+        {
+          "type": "lantern",
+          "x": 1200,
+          "y": 860
+        },
+        {
+          "type": "bamboo",
+          "x": 560,
+          "y": 860
+        }
+      ],
+      "memeTags": [
+        "素材:豆包",
+        "音效:胡萝卜纸巾猫",
+        "文案:当个事儿办"
+      ],
+      "richLayer": [
+        "F1",
+        "F5",
+        "F7"
+      ],
+      "failPoseMap": {
+        "fall": "湿纸摊平"
+      },
+      "teachImageRef": "assets/teach/09.svg",
+      "rhythmRole": "分离点",
+      "soloPath": [
+        "A 站上留守机关",
+        "Tab 切 B 进入传送门",
+        "B 在高台按开关锁定传送",
+        "Tab 切 A 传送上来"
+      ],
+      "failCondition": "任一角色落水或中机关 3 次；第 3 次本关重来",
+      "worldWidth": 3600
+    },
+    {
+      "id": "10",
+      "stage": 3,
+      "artStyle": "ink",
+      "name": "鼓点如雨",
+      "mechanicFamily": "节奏跑酷",
+      "coopType": "sync",
+      "difficulty": "中",
+      "terrainBlocks": [
+        {
+          "x": 0,
+          "y": 860,
+          "w": 560,
+          "h": 220,
+          "type": "solid",
+          "label": "左岸"
+        },
+        {
+          "x": 560,
+          "y": 880,
+          "w": 840,
+          "h": 200,
+          "type": "water",
+          "label": "鼓浪"
+        },
+        {
+          "x": 1400,
+          "y": 860,
+          "w": 520,
+          "h": 220,
+          "type": "solid",
+          "label": "右岸"
+        },
+        {
+          "x": 1920,
+          "y": 860,
+          "w": 80,
+          "h": 220,
+          "type": "solid",
+          "label": "平台"
+        },
+        {
+          "x": 2000,
+          "y": 900,
+          "w": 1000,
+          "h": 180,
+          "type": "water",
+          "label": "鼓浪"
+        },
+        {
+          "x": 3000,
+          "y": 860,
+          "w": 600,
+          "h": 220,
+          "type": "solid",
+          "label": "平台"
+        }
+      ],
+      "mechanismParams": {
+        "kind": "rhythm",
+        "bpm": 96,
+        "rollers": [
+          {
+            "x": 590,
+            "y": 800,
+            "w": 200,
+            "h": 22,
+            "amp": 40,
+            "phase": 0,
+            "speed": 1.4
+          },
+          {
+            "x": 820,
+            "y": 800,
+            "w": 200,
+            "h": 22,
+            "amp": 55,
+            "phase": 1.2,
+            "speed": 1.45
+          },
+          {
+            "x": 1050,
+            "y": 800,
+            "w": 200,
+            "h": 22,
+            "amp": 45,
+            "phase": 2.2,
+            "speed": 1.5
+          },
+          {
+            "x": 1270,
+            "y": 800,
+            "w": 200,
+            "h": 22,
+            "amp": 60,
+            "phase": 3.1,
+            "speed": 1.35
+          },
+          {
+            "x": 2040,
+            "y": 800,
+            "w": 200,
+            "h": 22,
+            "amp": 52,
+            "phase": 0.6,
+            "speed": 1.42
+          },
+          {
+            "x": 2230,
+            "y": 800,
+            "w": 200,
+            "h": 22,
+            "amp": 66,
+            "phase": 1.8,
+            "speed": 1.5
+          },
+          {
+            "x": 2420,
+            "y": 800,
+            "w": 200,
+            "h": 22,
+            "amp": 48,
+            "phase": 2.8,
+            "speed": 1.46
+          },
+          {
+            "x": 2610,
+            "y": 800,
+            "w": 200,
+            "h": 22,
+            "amp": 72,
+            "phase": 3.9,
+            "speed": 1.38
+          },
+          {
+            "x": 2800,
+            "y": 800,
+            "w": 200,
+            "h": 22,
+            "amp": 58,
+            "phase": 0.9,
+            "speed": 1.46
+          }
+        ]
+      },
+      "spawn": {
+        "A": [
+          280,
+          860
+        ],
+        "B": [
+          140,
+          860
+        ]
+      },
+      "goal": {
+        "type": "bothInZone",
+        "zone": {
+          "x": 3340,
+          "y": 660,
+          "w": 220,
+          "h": 200
+        },
+        "label": "对岸鼓台",
+        "mark": [
+          3450,
+          860
+        ]
+      },
+      "decor": [
+        {
+          "type": "sealRing",
+          "x": 1820,
+          "y": 800
+        },
+        {
+          "type": "footprint",
+          "x": 480,
+          "y": 840
+        },
+        {
+          "type": "stone",
+          "x": 700,
+          "y": 1030
+        },
+        {
+          "type": "reed",
+          "x": 980,
+          "y": 1030
+        }
+      ],
+      "memeTags": [
+        "素材:疯狂的鸽子",
+        "音效:狗熊哆嗦毛",
+        "文案:助我破鼎"
+      ],
+      "richLayer": [
+        "F1",
+        "F3",
+        "F7"
+      ],
+      "failPoseMap": {
+        "fall": "湿纸摊平"
+      },
+      "teachImageRef": "assets/teach/10.svg",
+      "rhythmRole": "普通",
+      "soloPath": [
+        "A 踩拍跳过前两块滚筒",
+        "Tab 切 B 接手后两块",
+        "Tab 切回 A 到对岸",
+        "两人汇合"
+      ],
+      "failCondition": "任一角色落水或中机关 3 次；第 3 次本关重来",
+      "worldWidth": 3600
+    },
+    {
+      "id": "04",
+      "stage": 4,
+      "artStyle": "ink",
+      "name": "顺藤摸瓜",
+      "mechanicFamily": "绳索吊台",
+      "coopType": "relay",
+      "difficulty": "中",
+      "terrainBlocks": [
+        {
+          "x": 0,
+          "y": 900,
+          "w": 520,
+          "h": 180,
+          "type": "solid",
+          "label": "左岸"
+        },
+        {
+          "x": 520,
+          "y": 940,
+          "w": 480,
+          "h": 140,
+          "type": "water",
+          "label": "深潭"
+        },
+        {
+          "x": 1000,
+          "y": 900,
+          "w": 920,
+          "h": 180,
+          "type": "solid",
+          "label": "右塔基座"
+        },
+        {
+          "x": 1000,
+          "y": 500,
+          "w": 920,
+          "h": 40,
+          "type": "solid",
+          "label": "右塔上层"
+        },
+        {
+          "x": 1920,
+          "y": 500,
+          "w": 440,
+          "h": 40,
+          "type": "solid",
+          "label": "塔顶续桥"
+        },
+        {
+          "x": 2440,
+          "y": 400,
+          "w": 200,
+          "h": 22,
+          "type": "mover",
+          "axis": "y",
+          "range": 100,
+          "speed": 1.1,
+          "phase": 1.5707963267948966,
+          "label": "升降台"
+        },
+        {
+          "x": 2700,
+          "y": 300,
+          "w": 900,
+          "h": 40,
+          "type": "solid",
+          "label": "塔顶高台"
+        }
+      ],
+      "mechanismParams": {
+        "kind": "lift",
+        "pad": {
+          "x": 260,
+          "y": 880,
+          "w": 150,
+          "h": 20
+        },
+        "lift": {
+          "x": 700,
+          "y": 860,
+          "w": 170,
+          "h": 24,
+          "yUp": 520,
+          "yDown": 860
+        },
+        "latch": {
+          "x": 1060,
+          "y": 480,
+          "w": 110,
+          "h": 20
+        },
+        "riseSpeed": 210,
+        "fallSpeed": 75
+      },
+      "spawn": {
+        "A": [
+          160,
+          900
+        ],
+        "B": [
+          70,
+          900
+        ]
+      },
+      "goal": {
+        "type": "bothInZone",
+        "zone": {
+          "x": 3340,
+          "y": 100,
+          "w": 220,
+          "h": 200
+        },
+        "label": "塔顶印台",
+        "mark": [
+          3450,
+          300
+        ]
+      },
+      "decor": [
+        {
+          "type": "sealRing",
+          "x": 1800,
+          "y": 440
+        },
+        {
+          "type": "oxWeight",
+          "x": 380,
+          "y": 748
+        },
+        {
+          "type": "bamboo",
+          "x": 120,
+          "y": 880
+        },
+        {
+          "type": "lantern",
+          "x": 700,
+          "y": 880
+        },
+        {
+          "type": "cliff",
+          "x": 1000,
+          "y": 500,
+          "w": 920,
+          "h": 400
+        }
+      ],
+      "memeTags": [
+        "素材:开爪",
+        "音效:狗熊哆嗦毛",
+        "文案:当个事儿办"
+      ],
+      "richLayer": [
+        "F1",
+        "F7"
+      ],
+      "failPoseMap": {
+        "fall": "湿纸摊平"
+      },
+      "teachImageRef": "assets/teach/04.svg",
+      "rhythmRole": "普通",
+      "soloPath": [
+        "A 站上拉绳台按住蹲",
+        "Tab 切 B 站吊台升到塔顶",
+        "B 按插销固定吊台",
+        "Tab 切 A 踩踏板爬上去"
+      ],
+      "failCondition": "任一角色落水或中机关 3 次；第 3 次本关重来",
+      "worldWidth": 3600
+    },
+    {
+      "id": "11",
+      "stage": 4,
+      "artStyle": "cartoon",
+      "name": "推波助澜",
+      "mechanicFamily": "推挤对抗",
+      "coopType": "parallel",
+      "difficulty": "中",
+      "terrainBlocks": [
+        {
+          "x": 0,
+          "y": 880,
+          "w": 1920,
+          "h": 200,
+          "type": "solid",
+          "label": "石台"
+        },
+        {
+          "x": 940,
+          "y": 300,
+          "w": 80,
+          "h": 180,
+          "type": "solid",
+          "label": "门楣"
+        },
+        {
+          "x": 1920,
+          "y": 880,
+          "w": 280,
+          "h": 200,
+          "type": "solid",
+          "label": "平台"
+        },
+        {
+          "x": 2040,
+          "y": 860,
+          "w": 120,
+          "h": 20,
+          "type": "spike",
+          "label": "竹刺"
+        },
+        {
+          "x": 2200,
+          "y": 920,
+          "w": 1200,
+          "h": 160,
+          "type": "water",
+          "label": "刺海"
+        },
+        {
+          "x": 2260,
+          "y": 820,
+          "w": 340,
+          "h": 20,
+          "type": "oneway",
+          "label": "窄梁"
+        },
+        {
+          "x": 2660,
+          "y": 780,
+          "w": 340,
+          "h": 20,
+          "type": "oneway",
+          "label": "窄梁"
+        },
+        {
+          "x": 3060,
+          "y": 820,
+          "w": 320,
+          "h": 20,
+          "type": "oneway",
+          "label": "窄梁"
+        },
+        {
+          "x": 3400,
+          "y": 880,
+          "w": 400,
+          "h": 200,
+          "type": "solid",
+          "label": "平台"
+        }
+      ],
+      "mechanismParams": {
+        "kind": "push",
+        "plates": {
+          "L": {
+            "x": 220,
+            "y": 860,
+            "w": 150,
+            "h": 20
+          },
+          "R": {
+            "x": 700,
+            "y": 860,
+            "w": 150,
+            "h": 20
+          }
+        },
+        "ram": {
+          "x": 480,
+          "y": 800,
+          "w": 160,
+          "h": 90,
+          "travel": 400
+        },
+        "door": {
+          "x": 980,
+          "y": 480,
+          "w": 40,
+          "h": 400
+        },
+        "target": 100,
+        "rate": 52,
+        "decay": 24,
+        "imbalance": 0.35,
+        "imbalanceFloor": 12,
+        "imbalanceTime": 1,
+        "spring": {
+          "x": 1320,
+          "y": 860,
+          "w": 50,
+          "h": 20
+        }
+      },
+      "spawn": {
+        "A": [
+          140,
+          880
+        ],
+        "B": [
+          600,
+          880
+        ]
+      },
+      "goal": {
+        "type": "bothInZone",
+        "zone": {
+          "x": 3540,
+          "y": 680,
+          "w": 220,
+          "h": 200
+        },
+        "label": "石门后",
+        "mark": [
+          3650,
+          880
+        ]
+      },
+      "decor": [
+        {
+          "type": "lobster",
+          "x": 520,
+          "y": 820
+        },
+        {
+          "type": "sealRing",
+          "x": 1840,
+          "y": 800
+        },
+        {
+          "type": "lantern",
+          "x": 900,
+          "y": 860
+        },
+        {
+          "type": "stone",
+          "x": 1350,
+          "y": 850
+        }
+      ],
+      "memeTags": [
+        "素材:养龙虾",
+        "音效:牛来",
+        "文案:助我破鼎"
+      ],
+      "richLayer": [
+        "F1",
+        "F3",
+        "F7"
+      ],
+      "failPoseMap": {
+        "fall": "湿纸摊平"
+      },
+      "teachImageRef": "assets/teach/11.svg",
+      "rhythmRole": "普通",
+      "soloPath": [
+        "A 站左板向右推",
+        "Tab 切 B 站右板向左推",
+        "两边力气齐",
+        "石门被撞开"
+      ],
+      "failCondition": "任一角色落水或中机关 3 次；第 3 次本关重来",
+      "worldWidth": 3800
+    },
+    {
+      "id": "12",
+      "stage": 4,
+      "artStyle": "pixel",
+      "name": "墨滴成河",
+      "mechanicFamily": "收集积分",
+      "coopType": "parallel",
+      "difficulty": "中",
+      "terrainBlocks": [
+        {
+          "x": 0,
+          "y": 820,
+          "w": 780,
+          "h": 260,
+          "type": "solid",
+          "label": "左岸"
+        },
+        {
+          "x": 780,
+          "y": 860,
+          "w": 400,
+          "h": 220,
+          "type": "water",
+          "label": "墨河"
+        },
+        {
+          "x": 1180,
+          "y": 820,
+          "w": 740,
+          "h": 260,
+          "type": "solid",
+          "label": "右岸"
+        },
+        {
+          "x": 1920,
+          "y": 820,
+          "w": 380,
+          "h": 260,
+          "type": "solid",
+          "label": "平台"
+        },
+        {
+          "x": 2040,
+          "y": 800,
+          "w": 120,
+          "h": 20,
+          "type": "spike",
+          "label": "竹刺"
+        },
+        {
+          "x": 2300,
+          "y": 860,
+          "w": 1200,
+          "h": 220,
+          "type": "water",
+          "label": "墨海"
+        },
+        {
+          "x": 3120,
+          "y": 510,
+          "w": 680,
+          "h": 40,
+          "type": "solid",
+          "label": "塔顶"
+        },
+        {
+          "x": 2320,
+          "y": 750,
+          "w": 180,
+          "h": 70,
+          "type": "solid",
+          "label": "登高塔"
+        },
+        {
+          "x": 2520,
+          "y": 670,
+          "w": 180,
+          "h": 150,
+          "type": "solid",
+          "label": "登高塔"
+        },
+        {
+          "x": 2720,
+          "y": 590,
+          "w": 180,
+          "h": 230,
+          "type": "solid",
+          "label": "登高塔"
+        },
+        {
+          "x": 2920,
+          "y": 510,
+          "w": 180,
+          "h": 310,
+          "type": "solid",
+          "label": "登高塔"
+        },
+        {
+          "x": 3120,
+          "y": 510,
+          "w": 680,
+          "h": 310,
+          "type": "solid",
+          "label": "塔顶"
+        }
+      ],
+      "mechanismParams": {
+        "kind": "drops",
+        "drops": [
+          {
+            "x": 180,
+            "y": 800
+          },
+          {
+            "x": 320,
+            "y": 800
+          },
+          {
+            "x": 460,
+            "y": 800
+          },
+          {
+            "x": 560,
+            "y": 800
+          },
+          {
+            "x": 1360,
+            "y": 800
+          },
+          {
+            "x": 1480,
+            "y": 800
+          },
+          {
+            "x": 1600,
+            "y": 800
+          },
+          {
+            "x": 1680,
+            "y": 800
+          }
+        ],
+        "pools": {
+          "L": {
+            "x": 620,
+            "y": 790,
+            "w": 140,
+            "h": 26
+          },
+          "R": {
+            "x": 1180,
+            "y": 790,
+            "w": 140,
+            "h": 26
+          }
+        },
+        "lift": {
+          "x": 780,
+          "y": 1000,
+          "w": 400,
+          "h": 24,
+          "yUp": 820,
+          "yDown": 1000
+        },
+        "target": 8,
+        "respawn": 3,
+        "throwVx": 1200,
+        "throwVy": -420
+      },
+      "spawn": {
+        "A": [
+          200,
+          820
+        ],
+        "B": [
+          1380,
+          820
+        ]
+      },
+      "goal": {
+        "type": "bothInZone",
+        "zone": {
+          "x": 3540,
+          "y": 310,
+          "w": 220,
+          "h": 200
+        },
+        "label": "墨河汇流台",
+        "mark": [
+          3650,
+          510
+        ],
+        "requires": "done"
+      },
+      "decor": [
+        {
+          "type": "sealRing",
+          "x": 1860,
+          "y": 760
+        },
+        {
+          "type": "catFace",
+          "x": 900,
+          "y": 900
+        },
+        {
+          "type": "reed",
+          "x": 860,
+          "y": 1000
+        },
+        {
+          "type": "stone",
+          "x": 980,
+          "y": 1030
+        },
+        {
+          "type": "lantern",
+          "x": 1400,
+          "y": 800
+        }
+      ],
+      "memeTags": [
+        "素材:功夫小猫",
+        "音效:爱你老己",
+        "文案:夯爆了"
+      ],
+      "richLayer": [
+        "F1",
+        "F5",
+        "F7"
+      ],
+      "failPoseMap": {
+        "fall": "湿纸摊平"
+      },
+      "teachImageRef": "assets/teach/12.svg",
+      "rhythmRole": "汇合点",
+      "soloPath": [
+        "A 收左岸 4 滴抛进右池",
+        "Tab 切 B 收右岸 4 滴抛进左池",
+        "8 滴集齐",
+        "两人到汇流台"
+      ],
+      "failCondition": "任一角色落水或中机关 3 次；第 3 次本关重来",
+      "worldWidth": 3800
+    }
+  ],
+  "finalLevel": {
+    "id": "final",
+    "stage": null,
+    "artStyle": [
+      "ink",
+      "cartoon",
+      "pixel"
+    ],
+    "name": "墨海归宗",
+    "mechanicFamily": "多机制融合",
+    "fusedFamilies": [
+      "货栈箱塔",
+      "双生镜桥",
+      "逆风窄梁",
+      "滚刺坡",
+      "节奏跑酷"
+    ],
+    "coopType": "relay",
+    "difficulty": "高",
+    "terrainBlocks": [],
+    "mechanismParams": {},
+    "memeTags": [
+      "素材:奶娃",
+      "音效:咕咕嘎嘎",
+      "文案:牛来",
+      "文案:夯爆了"
+    ],
+    "richLayer": [
+      "F1",
+      "F7"
+    ],
+    "failPoseMap": {
+      "fall": "湿纸摊平"
+    },
+    "teachImageRef": "assets/teach/final.svg",
+    "rhythmRole": "汇合点",
+    "soloPath": [
+      "段一：低梁货舱 → 箱塔",
+      "段二：双生镜桥",
+      "段三：逆风窄梁",
+      "段四：滚刺坡",
+      "段五：踩点跳过九面鼓"
+    ],
+    "failCondition": "五段任一失败则该段原地重试",
+    "segments": [
+      {
+        "artStyle": "ink",
+        "title": "段一 · 配重",
+        "terrainBlocks": [
+          {
+            "x": 0,
+            "y": 820,
+            "w": 620,
+            "h": 260,
+            "type": "solid",
+            "label": "左岸"
+          },
+          {
+            "x": 1180,
+            "y": 820,
+            "w": 740,
+            "h": 260,
+            "type": "solid",
+            "label": "右岸"
+          },
+          {
+            "x": 620,
+            "y": 860,
+            "w": 560,
+            "h": 220,
+            "type": "water",
+            "label": "墨海"
+          },
+          {
+            "x": 1360,
+            "y": 720,
+            "w": 12,
+            "h": 100,
+            "type": "solid",
+            "label": "墨缸左壁"
+          },
+          {
+            "x": 1452,
+            "y": 720,
+            "w": 12,
+            "h": 100,
+            "type": "solid",
+            "label": "墨缸右壁"
+          },
+          {
+            "x": 1360,
+            "y": 812,
+            "w": 104,
+            "h": 8,
+            "type": "solid",
+            "label": "墨缸底"
+          },
+          {
+            "x": 1420,
+            "y": 760,
+            "w": 120,
+            "h": 60,
+            "type": "solid",
+            "label": "右岸石阶"
+          },
+          {
+            "x": 1560,
+            "y": 700,
+            "w": 360,
+            "h": 120,
+            "type": "solid",
+            "label": "印台"
+          },
+          {
+            "x": 1920,
+            "y": 820,
+            "w": 460,
+            "h": 260,
+            "type": "solid",
+            "label": "平台"
+          },
+          {
+            "x": 2050,
+            "y": 800,
+            "w": 130,
+            "h": 20,
+            "type": "spike",
+            "label": "竹刺"
+          },
+          {
+            "x": 2380,
+            "y": 650,
+            "w": 200,
+            "h": 90,
+            "type": "solid",
+            "label": "货舱低梁"
+          },
+          {
+            "x": 2400,
+            "y": 820,
+            "w": 300,
+            "h": 260,
+            "type": "solid",
+            "label": "平台"
+          },
+          {
+            "x": 2700,
+            "y": 750,
+            "w": 120,
+            "h": 70,
+            "type": "solid",
+            "label": "货箱"
+          },
+          {
+            "x": 2820,
+            "y": 680,
+            "w": 120,
+            "h": 140,
+            "type": "solid",
+            "label": "货箱"
+          },
+          {
+            "x": 2940,
+            "y": 610,
+            "w": 240,
+            "h": 210,
+            "type": "solid",
+            "label": "货箱高台"
+          },
+          {
+            "x": 3180,
+            "y": 860,
+            "w": 220,
+            "h": 220,
+            "type": "water",
+            "label": "墨河"
+          },
+          {
+            "x": 3260,
+            "y": 750,
+            "w": 80,
+            "h": 170,
+            "type": "solid",
+            "label": "落脚石"
+          },
+          {
+            "x": 3400,
+            "y": 820,
+            "w": 400,
+            "h": 260,
+            "type": "solid",
+            "label": "平台"
+          }
+        ],
+        "mechanismParams": {
+          "kind": "seesaw",
+          "seesawPivotX": 900,
+          "maxTiltDeg": 18,
+          "bridge": {
+            "x": 620,
+            "y": 820,
+            "w": 560,
+            "h": 18,
+            "hingeX": 1180
+          },
+          "plates": {
+            "left": {
+              "x": 440,
+              "y": 800,
+              "w": 150,
+              "h": 20
+            },
+            "right": {
+              "x": 1180,
+              "y": 800,
+              "w": 120,
+              "h": 20
+            }
+          },
+          "spring": {
+            "x": 1240,
+            "y": 800,
+            "w": 54,
+            "h": 20
+          },
+          "inkpot": {
+            "x": 1372,
+            "y": 720,
+            "w": 80,
+            "h": 92
+          }
+        },
+        "spawn": {
+          "A": [
+            220,
+            820
+          ],
+          "B": [
+            100,
+            820
+          ]
+        },
+        "goal": {
+          "type": "bothInZone",
+          "zone": {
+            "x": 3540,
+            "y": 620,
+            "w": 220,
+            "h": 200
+          },
+          "label": "印台",
+          "mark": [
+            3650,
+            820
+          ]
+        },
+        "decor": [
+          {
+            "type": "oxWeight",
+            "x": 515,
+            "y": 770
+          },
+          {
+            "type": "doubao",
+            "x": 1760,
+            "y": 640
+          },
+          {
+            "type": "reed",
+            "x": 900,
+            "y": 990
+          },
+          {
+            "type": "lantern",
+            "x": 1520,
+            "y": 670
+          },
+          {
+            "type": "bamboo",
+            "x": 1880,
+            "y": 800
+          }
+        ],
+        "worldWidth": 3800
+      },
+      {
+        "artStyle": "cartoon",
+        "title": "段二 · 同步",
+        "terrainBlocks": [
+          {
+            "x": 0,
+            "y": 880,
+            "w": 720,
+            "h": 200,
+            "type": "solid",
+            "label": "左台"
+          },
+          {
+            "x": 720,
+            "y": 940,
+            "w": 340,
+            "h": 140,
+            "type": "water",
+            "label": "墨池"
+          },
+          {
+            "x": 1060,
+            "y": 880,
+            "w": 860,
+            "h": 200,
+            "type": "solid",
+            "label": "右台"
+          },
+          {
+            "x": 720,
+            "y": 880,
+            "w": 340,
+            "h": 20,
+            "type": "solid",
+            "label": "石桥"
+          },
+          {
+            "x": 1920,
+            "y": 880,
+            "w": 400,
+            "h": 200,
+            "type": "solid",
+            "label": "平台"
+          },
+          {
+            "x": 2320,
+            "y": 920,
+            "w": 880,
+            "h": 160,
+            "type": "water",
+            "label": "镜河"
+          },
+          {
+            "x": 2360,
+            "y": 820,
+            "w": 150,
+            "h": 20,
+            "type": "oneway",
+            "label": "下层镜桥"
+          },
+          {
+            "x": 2560,
+            "y": 820,
+            "w": 150,
+            "h": 20,
+            "type": "oneway",
+            "label": "下层镜桥"
+          },
+          {
+            "x": 2760,
+            "y": 820,
+            "w": 150,
+            "h": 20,
+            "type": "oneway",
+            "label": "下层镜桥"
+          },
+          {
+            "x": 2940,
+            "y": 820,
+            "w": 150,
+            "h": 20,
+            "type": "oneway",
+            "label": "下层镜桥"
+          },
+          {
+            "x": 2460,
+            "y": 740,
+            "w": 150,
+            "h": 20,
+            "type": "oneway",
+            "label": "上层镜桥"
+          },
+          {
+            "x": 2660,
+            "y": 740,
+            "w": 150,
+            "h": 20,
+            "type": "oneway",
+            "label": "上层镜桥"
+          },
+          {
+            "x": 2860,
+            "y": 740,
+            "w": 150,
+            "h": 20,
+            "type": "oneway",
+            "label": "上层镜桥"
+          },
+          {
+            "x": 3060,
+            "y": 740,
+            "w": 120,
+            "h": 20,
+            "type": "oneway",
+            "label": "上层镜桥"
+          },
+          {
+            "x": 3200,
+            "y": 880,
+            "w": 600,
+            "h": 200,
+            "type": "solid",
+            "label": "平台"
+          }
+        ],
+        "mechanismParams": {
+          "kind": "syncDoor",
+          "plates": [
+            {
+              "id": "L",
+              "x": 300,
+              "y": 860,
+              "w": 180,
+              "h": 20
+            },
+            {
+              "id": "R",
+              "x": 1180,
+              "y": 860,
+              "w": 180,
+              "h": 20
+            }
+          ],
+          "window": 0.8,
+          "hold": 4,
+          "door": {
+            "x": 1580,
+            "y": 480,
+            "w": 40,
+            "h": 400,
+            "openW": 40
+          }
+        },
+        "spawn": {
+          "A": [
+            200,
+            880
+          ],
+          "B": [
+            1120,
+            880
+          ]
+        },
+        "goal": {
+          "type": "bothInZone",
+          "zone": {
+            "x": 3540,
+            "y": 680,
+            "w": 220,
+            "h": 200
+          },
+          "label": "终点印章台",
+          "mark": [
+            3650,
+            880
+          ]
+        },
+        "decor": [
+          {
+            "type": "sealRing",
+            "x": 1840,
+            "y": 780
+          },
+          {
+            "type": "lantern",
+            "x": 700,
+            "y": 860
+          },
+          {
+            "type": "stone",
+            "x": 900,
+            "y": 1040
+          }
+        ],
+        "worldWidth": 3800
+      },
+      {
+        "artStyle": "pixel",
+        "title": "段三 · 推挤",
+        "terrainBlocks": [
+          {
+            "x": 0,
+            "y": 880,
+            "w": 1920,
+            "h": 200,
+            "type": "solid",
+            "label": "终章石台"
+          },
+          {
+            "x": 1020,
+            "y": 300,
+            "w": 80,
+            "h": 180,
+            "type": "solid",
+            "label": "门楣"
+          },
+          {
+            "x": 1650,
+            "y": 860,
+            "w": 120,
+            "h": 20,
+            "type": "spike",
+            "label": "门后竹刺"
+          },
+          {
+            "x": 1920,
+            "y": 880,
+            "w": 280,
+            "h": 200,
+            "type": "solid",
+            "label": "平台"
+          },
+          {
+            "x": 2040,
+            "y": 860,
+            "w": 120,
+            "h": 20,
+            "type": "spike",
+            "label": "竹刺"
+          },
+          {
+            "x": 2200,
+            "y": 920,
+            "w": 1200,
+            "h": 160,
+            "type": "water",
+            "label": "刺海"
+          },
+          {
+            "x": 2260,
+            "y": 820,
+            "w": 340,
+            "h": 20,
+            "type": "oneway",
+            "label": "窄梁"
+          },
+          {
+            "x": 2660,
+            "y": 780,
+            "w": 340,
+            "h": 20,
+            "type": "oneway",
+            "label": "窄梁"
+          },
+          {
+            "x": 3060,
+            "y": 820,
+            "w": 320,
+            "h": 20,
+            "type": "oneway",
+            "label": "窄梁"
+          },
+          {
+            "x": 3400,
+            "y": 880,
+            "w": 400,
+            "h": 200,
+            "type": "solid",
+            "label": "平台"
+          }
+        ],
+        "mechanismParams": {
+          "kind": "push",
+          "plates": {
+            "L": {
+              "x": 300,
+              "y": 860,
+              "w": 130,
+              "h": 20
+            },
+            "R": {
+              "x": 880,
+              "y": 860,
+              "w": 130,
+              "h": 20
+            }
+          },
+          "ram": {
+            "x": 560,
+            "y": 800,
+            "w": 150,
+            "h": 90,
+            "travel": 400
+          },
+          "door": {
+            "x": 1060,
+            "y": 480,
+            "w": 40,
+            "h": 400
+          },
+          "target": 100,
+          "rate": 52,
+          "decay": 24,
+          "imbalance": 0.35,
+          "imbalanceFloor": 12,
+          "imbalanceTime": 1
+        },
+        "spawn": {
+          "A": [
+            180,
+            880
+          ],
+          "B": [
+            760,
+            880
+          ]
+        },
+        "goal": {
+          "type": "bothInZone",
+          "zone": {
+            "x": 3540,
+            "y": 680,
+            "w": 220,
+            "h": 200
+          },
+          "label": "终章推挤台",
+          "mark": [
+            3650,
+            880
+          ],
+          "requires": "fired"
+        },
+        "decor": [
+          {
+            "type": "lantern",
+            "x": 900,
+            "y": 860
+          },
+          {
+            "type": "stone",
+            "x": 1700,
+            "y": 1030
+          }
+        ],
+        "worldWidth": 3800
+      },
+      {
+        "artStyle": "ink",
+        "title": "段四 · 合体",
+        "terrainBlocks": [
+          {
+            "x": 0,
+            "y": 880,
+            "w": 1920,
+            "h": 200,
+            "type": "solid",
+            "label": "墨海石台"
+          },
+          {
+            "x": 560,
+            "y": 860,
+            "w": 740,
+            "h": 20,
+            "type": "spike",
+            "label": "墨海尖刺"
+          },
+          {
+            "x": 500,
+            "y": 500,
+            "w": 800,
+            "h": 70,
+            "type": "solid",
+            "label": "墨浪顶"
+          },
+          {
+            "x": 1920,
+            "y": 880,
+            "w": 280,
+            "h": 200,
+            "type": "solid",
+            "label": "平台"
+          },
+          {
+            "x": 2200,
+            "y": 740,
+            "w": 300,
+            "h": 140,
+            "type": "solid",
+            "label": "滚坡"
+          },
+          {
+            "x": 2340,
+            "y": 720,
+            "w": 120,
+            "h": 20,
+            "type": "spike",
+            "label": "坡刺"
+          },
+          {
+            "x": 2500,
+            "y": 810,
+            "w": 300,
+            "h": 70,
+            "type": "solid",
+            "label": "滚坡"
+          },
+          {
+            "x": 2700,
+            "y": 790,
+            "w": 80,
+            "h": 20,
+            "type": "spike",
+            "label": "坡刺"
+          },
+          {
+            "x": 2800,
+            "y": 880,
+            "w": 400,
+            "h": 200,
+            "type": "solid",
+            "label": "平台"
+          },
+          {
+            "x": 3200,
+            "y": 920,
+            "w": 220,
+            "h": 160,
+            "type": "water",
+            "label": "墨河"
+          },
+          {
+            "x": 3290,
+            "y": 810,
+            "w": 80,
+            "h": 170,
+            "type": "solid",
+            "label": "落脚石"
+          },
+          {
+            "x": 3420,
+            "y": 880,
+            "w": 380,
+            "h": 200,
+            "type": "solid",
+            "label": "平台"
+          }
+        ],
+        "mechanismParams": {
+          "kind": "merge",
+          "startCircle": {
+            "x": 460,
+            "y": 880
+          },
+          "endCircle": {
+            "x": 1380,
+            "y": 880
+          },
+          "radius": 40,
+          "limit": 2.5,
+          "spikes": {
+            "x": 560,
+            "y": 860,
+            "w": 740,
+            "h": 20
+          },
+          "spring": {
+            "x": 1500,
+            "y": 860,
+            "w": 50,
+            "h": 20
+          }
+        },
+        "spawn": {
+          "A": [
+            380,
+            880
+          ],
+          "B": [
+            500,
+            880
+          ]
+        },
+        "goal": {
+          "type": "bothInZone",
+          "zone": {
+            "x": 3540,
+            "y": 680,
+            "w": 220,
+            "h": 200
+          },
+          "label": "墨海归宗",
+          "mark": [
+            3650,
+            880
+          ]
+        },
+        "decor": [
+          {
+            "type": "stone",
+            "x": 1800,
+            "y": 1030
+          }
+        ],
+        "worldWidth": 3800
+      },
+      {
+        "artStyle": "pixel",
+        "title": "段五 · 潮鼓",
+        "terrainBlocks": [
+          {
+            "x": 0,
+            "y": 880,
+            "w": 560,
+            "h": 200,
+            "type": "solid",
+            "label": "左岸"
+          },
+          {
+            "x": 560,
+            "y": 900,
+            "w": 2040,
+            "h": 180,
+            "type": "water",
+            "label": "墨海鼓潮"
+          },
+          {
+            "x": 2600,
+            "y": 880,
+            "w": 1000,
+            "h": 200,
+            "type": "solid",
+            "label": "终章鼓台"
+          },
+          {
+            "x": 3100,
+            "y": 860,
+            "w": 120,
+            "h": 20,
+            "type": "spike",
+            "label": "终章竹刺"
+          }
+        ],
+        "mechanismParams": {
+          "kind": "rhythm",
+          "bpm": 108,
+          "rollers": [
+            {
+              "x": 620,
+              "y": 800,
+              "w": 200,
+              "h": 22,
+              "amp": 48,
+              "phase": 0.2,
+              "speed": 1.5
+            },
+            {
+              "x": 840,
+              "y": 800,
+              "w": 200,
+              "h": 22,
+              "amp": 64,
+              "phase": 1.5,
+              "speed": 1.42
+            },
+            {
+              "x": 1060,
+              "y": 800,
+              "w": 200,
+              "h": 22,
+              "amp": 40,
+              "phase": 2.4,
+              "speed": 1.55
+            },
+            {
+              "x": 1280,
+              "y": 800,
+              "w": 200,
+              "h": 22,
+              "amp": 70,
+              "phase": 3.3,
+              "speed": 1.38
+            },
+            {
+              "x": 1500,
+              "y": 800,
+              "w": 200,
+              "h": 22,
+              "amp": 52,
+              "phase": 4.2,
+              "speed": 1.48
+            },
+            {
+              "x": 1720,
+              "y": 800,
+              "w": 200,
+              "h": 22,
+              "amp": 76,
+              "phase": 5.1,
+              "speed": 1.34
+            },
+            {
+              "x": 1940,
+              "y": 800,
+              "w": 200,
+              "h": 22,
+              "amp": 58,
+              "phase": 0.9,
+              "speed": 1.46
+            },
+            {
+              "x": 2160,
+              "y": 800,
+              "w": 200,
+              "h": 22,
+              "amp": 68,
+              "phase": 2,
+              "speed": 1.4
+            },
+            {
+              "x": 2380,
+              "y": 800,
+              "w": 200,
+              "h": 22,
+              "amp": 50,
+              "phase": 3.6,
+              "speed": 1.52
+            }
+          ]
+        },
+        "spawn": {
+          "A": [
+            300,
+            880
+          ],
+          "B": [
+            180,
+            880
+          ]
+        },
+        "goal": {
+          "type": "bothInZone",
+          "zone": {
+            "x": 3340,
+            "y": 680,
+            "w": 220,
+            "h": 200
+          },
+          "label": "潮鼓归印",
+          "mark": [
+            3450,
+            880
+          ]
+        },
+        "decor": [
+          {
+            "type": "footprint",
+            "x": 420,
+            "y": 860
+          },
+          {
+            "type": "sealRing",
+            "x": 3480,
+            "y": 800
+          },
+          {
+            "type": "lantern",
+            "x": 2750,
+            "y": 860
+          },
+          {
+            "type": "stone",
+            "x": 3000,
+            "y": 1030
+          }
+        ],
+        "worldWidth": 3600
+      }
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "twin-shade",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "《双影》TWIN SHADE —— 双人同屏水墨闯关小游戏（Vue 3 + Vite + Canvas 2D）",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "vue": "^3.5.13"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.2.1",
+    "vite": "^6.0.7"
+  }
+}

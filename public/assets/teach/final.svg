@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 320" font-family="'Songti SC','STSong','SimSun',serif">
+  <rect x="20" y="20" width="420" height="280" fill="#F3EAD7" stroke="#1A1918" stroke-width="3" rx="6"/>
+  <rect x="460" y="20" width="420" height="280" fill="#FFF6E5" stroke="#3A2A22" stroke-width="4" rx="12"/>
+  <text x="230" y="62" font-size="28" text-anchor="middle" fill="#1A1918">段一 · 水墨 · 配重过桥</text>
+  <rect x="50" y="230" width="120" height="30" fill="#1A1918" opacity="0.8" rx="4"/>
+  <rect x="290" y="230" width="120" height="30" fill="#1A1918" opacity="0.8" rx="4"/>
+  <path d="M170 232 L290 216" stroke="#6E6A61" stroke-width="14" stroke-linecap="round"/>
+  <circle cx="110" cy="180" r="24" fill="#1A1918"/>
+  <text x="230" y="290" font-size="22" text-anchor="middle" fill="#1A1918">有人压住近端，桥面才抬</text>
+  <text x="670" y="62" font-size="28" text-anchor="middle" fill="#3A2A22">段二 · 卡通 · 同步开门</text>
+  <rect x="520" y="236" width="90" height="24" fill="#F2C14E" stroke="#3A2A22" stroke-width="4" rx="8"/>
+  <rect x="730" y="236" width="90" height="24" fill="#F2C14E" stroke="#3A2A22" stroke-width="4" rx="8"/>
+  <circle cx="565" cy="180" r="14" fill="#B8352B"/>
+  <circle cx="775" cy="180" r="14" fill="#B8352B"/>
+  <rect x="600" y="150" width="130" height="34" fill="#FFF6E5" stroke="#B8352B" stroke-width="2" rx="4"/>
+  <text x="665" y="174" font-size="22" text-anchor="middle" fill="#B8352B">0.8 秒</text>
+  <text x="670" y="290" font-size="22" text-anchor="middle" fill="#3A2A22">各踩一块石板，一起亮</text>
+</svg>

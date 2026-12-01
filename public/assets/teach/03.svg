@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 320" font-family="'Songti SC','STSong','SimSun',serif">
+  <rect x="0" y="260" width="900" height="60" fill="#1A1918" opacity="0.8"/>
+  <rect x="150" y="236" width="120" height="24" fill="#F2C14E" stroke="#3A2A22" stroke-width="4" rx="8"/>
+  <rect x="630" y="236" width="120" height="24" fill="#F2C14E" stroke="#3A2A22" stroke-width="4" rx="8"/>
+  <circle cx="210" cy="170" r="16" fill="#B8352B"/>
+  <circle cx="690" cy="170" r="16" fill="#B8352B"/>
+  <path d="M226 170 H674" stroke="#B8352B" stroke-width="3" stroke-dasharray="10 10"/>
+  <rect x="405" y="130" width="110" height="40" fill="#F3EAD7" stroke="#B8352B" stroke-width="2" rx="4"/>
+  <text x="460" y="158" font-size="26" text-anchor="middle" fill="#B8352B">0.8 秒</text>
+  <text x="210" y="290" font-size="22" text-anchor="middle" fill="#F3EAD7">石板</text>
+  <text x="690" y="290" font-size="22" text-anchor="middle" fill="#F3EAD7">石板</text>
+  <rect x="790" y="60" width="40" height="200" fill="#8FC7D6" stroke="#3A2A22" stroke-width="4" rx="6"/>
+  <text x="810" y="46" font-size="22" text-anchor="middle" fill="#3A2A22">门</text>
+  <text x="450" y="80" font-size="28" text-anchor="middle" fill="#1A1918">两个人各踩一块，一起亮，门才开</text>
+</svg>
